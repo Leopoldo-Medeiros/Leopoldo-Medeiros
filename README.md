@@ -11,9 +11,9 @@ dev team.
   <img src="./assets/analytics-grid.svg" alt="Leopoldo Medeiros — this quarter, in numbers" width="100%" />
 </p>
 
-*Q4 activity: 582 contributions this year across 13 repos, concentrated in `codecv6` and `syncroweb`, mostly on weekdays.*
+*582 contributions this year, spread across 13 repos but mostly in `codecv6` and `syncroweb` this quarter, concentrated on weekdays.*
 
-**Featured**
+### Featured
 - [`nr-alerts-training`](https://github.com/Leopoldo-Medeiros/nr-alerts-training) — 14-module technical training on New Relic Alerts, written for support engineers
 - [`gabriel-fonoaudiologia-website`](https://github.com/Leopoldo-Medeiros/gabriel-fonoaudiologia-website) — trilingual (PT/ES/EN) site shipped end-to-end for a freelance client
 - [`Online-CV`](https://github.com/Leopoldo-Medeiros/Online-CV) — this portfolio (Astro + TypeScript)
