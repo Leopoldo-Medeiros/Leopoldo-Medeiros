@@ -5,7 +5,8 @@ and build the tooling that prevents them. Background as a fullstack engineer
 (PHP/Laravel, MySQL, Vue/Nuxt), now also shipping TypeScript & Node.js with New Relic's
 dev team.
 
-**Stack:** PHP · Laravel · TypeScript · Node.js · Vue · Nuxt · MySQL
+**Stack**
+`PHP` `Laravel` `TypeScript` `Node.js` `Vue` `Nuxt` `MySQL`
 
 <p align="center">
   <img src="./assets/analytics-grid.svg" alt="Leopoldo Medeiros — this quarter, in numbers" width="100%" />
