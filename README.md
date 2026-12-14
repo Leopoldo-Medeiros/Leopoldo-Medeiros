@@ -17,6 +17,8 @@ dev team.
 </p>
 
 ### Featured
+- [`Dynamic-Repo-Explorer`](https://github.com/Leopoldo-Medeiros/Dynamic-Repo-Explorer) — full-stack GitHub repo explorer: React/Vite frontend, Express/TypeScript API with caching and rate limiting
+  `React` `TypeScript` `Node.js` `Express`
 - [`nr-alerts-training`](https://github.com/Leopoldo-Medeiros/nr-alerts-training) — 14-module technical training on New Relic Alerts, written for support engineers
   `JavaScript` `Vite`
 - [`gabriel-fonoaudiologia-website`](https://github.com/Leopoldo-Medeiros/gabriel-fonoaudiologia-website) — trilingual (PT/ES/EN) site shipped end-to-end for a freelance client
