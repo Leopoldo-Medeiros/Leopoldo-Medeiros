@@ -1,59 +1,14 @@
-<div style="max-width: 100%; text-align: center;">
-  <!-- Animated Typing Text -->
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,%20I%20am%20Leo!%20%F0%9F%98%8E;&font=Fira%20Code&center=true&width=920&height=100&duration=4000&pause=1000&size=30" alt="Welcome to my profile" style="display: block; margin: 0 auto;">
-</div>
+### Leopoldo Medeiros
 
-## 🤓 My Skills
+Senior Technical Support Engineer & APM SME at New Relic. Background as a fullstack
+engineer (PHP/Laravel, MySQL, Vue/Nuxt), currently building out TypeScript & Node.js
+skills working directly with New Relic's dev team.
 
-#### Main Stacks:
+**Stack:** PHP · Laravel · TypeScript · Node.js · Vue · Nuxt · MySQL
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![Laravel](https://img.shields.io/badge/Laravel-FF69B4?style=for-the-badge&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-8F0A1A?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Tailwindcss](https://img.shields.io/badge/Tailwindcss-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-
-
-#### Studying at this moment:
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Typescript](https://img.shields.io/badge/Typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
-
-#### Databases:
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-#### Workstation Tools:
-
-![PhpStorm](https://img.shields.io/badge/phpstorm-143?style=for-the-badge&logo=phpstorm&logoColor=black&color=black&labelColor=darkorchid)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)&nbsp;
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)&nbsp;
-
-#### Education:
-![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=grey)
-![Leetcode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
-![Amigoscode](https://img.shields.io/badge/Amigoscode-00C9A7?style=for-the-badge&logo=amigoscode&logoColor=white)
-
-
-## Contacts:
-
-<div style="text-align: center; margin: 20px 0;">
-  <a href="mailto:contato.leopoldof.medeiros@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me">
-  </a>
-  <a href="https://www.linkedin.com/in/leopoldomedeiros/">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the.badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
-  </a>
-</div>
-
-<div style="text-align: center;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leopoldo-Medeiros/Leopoldo-Medeiros/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leopoldo-Medeiros/Leopoldo-Medeiros/output/pacman-contribution-graph.svg">
-    <img alt="GitHub contribution graph showing my activity" src="https://raw.githubusercontent.com/Leopoldo-Medeiros/Leopoldo-Medeiros/output/pacman-contribution-graph.svg">
-  </picture>
-</div>
+**Featured**
+- [`nr-alerts-training`](https://github.com/Leopoldo-Medeiros/nr-alerts-training) — 14-module technical training on New Relic Alerts, written for support engineers
+- [`gabriel-fonoaudiologia-website`](https://github.com/Leopoldo-Medeiros/gabriel-fonoaudiologia-website) — trilingual (PT/ES/EN) site shipped end-to-end for a freelance client
+- [`Online-CV`](https://github.com/Leopoldo-Medeiros/Online-CV) — this portfolio (Astro + TypeScript)
+   
+[LinkedIn](https://www.linkedin.com/in/leopoldomedeiros/) · [contato.leopoldof.medeiros@gmail.com](mailto:contato.leopoldof.medeiros@gmail.com) 
