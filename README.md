@@ -18,7 +18,10 @@ dev team.
 
 ### Featured
 - [`nr-alerts-training`](https://github.com/Leopoldo-Medeiros/nr-alerts-training) — 14-module technical training on New Relic Alerts, written for support engineers
+  `JavaScript` `Vite`
 - [`gabriel-fonoaudiologia-website`](https://github.com/Leopoldo-Medeiros/gabriel-fonoaudiologia-website) — trilingual (PT/ES/EN) site shipped end-to-end for a freelance client
-- [`Online-CV`](https://github.com/Leopoldo-Medeiros/Online-CV) — this portfolio (Astro + TypeScript)
+  `React` `TypeScript` `Tailwind CSS`
+- [`Online-CV`](https://github.com/Leopoldo-Medeiros/Online-CV) — this portfolio
+  `Astro` `TypeScript`
 
 [LinkedIn](https://www.linkedin.com/in/leopoldomedeiros/) · [contato.leopoldof.medeiros@gmail.com](mailto:contato.leopoldof.medeiros@gmail.com)
