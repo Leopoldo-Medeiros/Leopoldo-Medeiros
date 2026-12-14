@@ -1,18 +1,17 @@
 ### Leopoldo Medeiros
 
+Senior TSE + Software Engineer at New Relic. I diagnose JVM/distributed-systems issues
+and build the tooling that prevents them. Background as a fullstack engineer
+(PHP/Laravel, MySQL, Vue/Nuxt), now also shipping TypeScript & Node.js with New Relic's
+dev team.
+
+**Stack:** PHP · Laravel · TypeScript · Node.js · Vue · Nuxt · MySQL
+
 <p align="center">
   <img src="./assets/analytics-grid.svg" alt="Leopoldo Medeiros — this quarter, in numbers" width="100%" />
 </p>
 
-- **Commits lean on one project** — most of Q4 went into `codecv6` (a personal build) plus `syncroweb`
-- **Spread, not siloed** — 582 contributions this year land across 13 repositories, not one
-- **Weekdays carry the load** — activity is concentrated Monday–Friday, light on weekends
-
-Senior Technical Support Engineer & APM SME at New Relic. Background as a fullstack
-engineer (PHP/Laravel, MySQL, Vue/Nuxt), currently building out TypeScript & Node.js
-skills working directly with New Relic's dev team.
-
-**Stack:** PHP · Laravel · TypeScript · Node.js · Vue · Nuxt · MySQL
+*Q4 activity: 582 contributions this year across 13 repos, concentrated in `codecv6` and `syncroweb`, mostly on weekdays.*
 
 **Featured**
 - [`nr-alerts-training`](https://github.com/Leopoldo-Medeiros/nr-alerts-training) — 14-module technical training on New Relic Alerts, written for support engineers
