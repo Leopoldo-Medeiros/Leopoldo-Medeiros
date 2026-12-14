@@ -9,6 +9,10 @@ dev team.
 `PHP` `Laravel` `TypeScript` `Node.js` `Vue` `Nuxt` `MySQL`
 
 <p align="center">
+  <img src="./assets/languages-bar.svg" alt="Primary language across repositories" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/analytics-grid.svg" alt="Leopoldo Medeiros — this quarter, in numbers" width="100%" />
 </p>
 
