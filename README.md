@@ -1,7 +1,7 @@
 ### Leopoldo Medeiros
 
-Senior TSE + Software Engineer at New Relic. I diagnose JVM/distributed-systems issues
-and build the tooling that prevents them. Background as a fullstack engineer
+Senior TSE + Software Engineer at New Relic. I build and debug production systems —
+from root-cause fixes to shipping new features. Background as a fullstack engineer
 (PHP/Laravel, MySQL, Vue/Nuxt), now also shipping TypeScript & Node.js with New Relic's
 dev team.
 
