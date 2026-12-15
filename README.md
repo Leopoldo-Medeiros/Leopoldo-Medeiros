@@ -1,4 +1,6 @@
-### Leopoldo Medeiros
+<p align="center">
+  <img src="./assets/name-reveal.svg" alt="Leopoldo Medeiros — Senior TSE + Software Engineer, New Relic" width="100%" />
+</p>
 
 Senior TSE + Software Engineer at New Relic. I build and debug production systems —
 from root-cause fixes to shipping new features. Background as a fullstack engineer
